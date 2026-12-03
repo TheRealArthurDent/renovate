@@ -80,6 +80,13 @@ What it sets:
   Hub provides; images from ghcr.io, lscr.io and quay.io are left out and
   stay PRs merged by hand.
 
+Container images come from Docker Hub whenever the image is published there,
+or else from another registry that gives Renovate a release timestamp: without
+one, `minimumReleaseAge` can't hold an update back. ghcr.io and the like only
+for images that exist nowhere else. Self-built images (such as the IKEA
+firmware downloader) are the exception: their repo sets `minimumReleaseAge` to
+`null` for them, so their updates aren't held back.
+
 Auto-merge uses GitHub's auto-merge on the PR (`automergeType: pr`): the
 repos' rulesets require a PR and green checks for `main`, so a branch
 automerge can't push there. Minor and major image updates are never

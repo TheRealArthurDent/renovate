@@ -78,7 +78,7 @@
       ],
       "automerge": true,
       "automergeType": "pr",
-      "description": "Docker image patches: merged by GitHub auto-merge once the required checks pass, and only once the release is minimumReleaseAge old. The release timestamp is required here, so an image without one (only Docker Hub has them; ghcr.io and other registries don't) isn't auto-merged on day one: those are left out and stay PRs merged by hand. The merge lands on main; it reaches the Pis with the next Ansible run.",
+      "description": "Docker image patches: merged by GitHub auto-merge once the required checks pass, and only once the release is minimumReleaseAge old. The release timestamp is required here, so an image without one (only Docker Hub has them; ghcr.io and other registries don't) isn't auto-merged on day one: those are left out and stay PRs merged by hand. So the repos pull an image from Docker Hub whenever it is published there; self-built images are the exception and set minimumReleaseAge to null in their repo. The merge lands on main; it reaches the Pis with the next Ansible run.",
       "matchDatasources": [
         "docker"
       ],

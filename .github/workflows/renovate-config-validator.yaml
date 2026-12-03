@@ -15,9 +15,10 @@ jobs:
   validate:
     runs-on: ubuntu-latest
     env:
-      # The same image the Renovate runs use (renovatebot/github-action's default renovate-version), so the
-      # validator knows exactly the options, presets and migrations of the runs.
-      RENOVATE_IMAGE: ghcr.io/renovatebot/renovate:44
+      # The same image the Renovate runs use (renovatebot/github-action's default renovate-version; Docker Hub's
+      # renovate/renovate is the same image as ghcr.io/renovatebot/renovate), so the validator knows exactly the
+      # options, presets and migrations of the runs.
+      RENOVATE_IMAGE: renovate/renovate:44
     steps:
       - name: Checkout code
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
