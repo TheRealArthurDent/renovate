@@ -21,7 +21,7 @@ jobs:
           persist-credentials: false
 
       - name: Spellcheck
-        uses: reviewdog/action-misspell@c846b6b0996029d2d39540c8ffebebbd957072db # v1.31.0
+        uses: reviewdog/action-misspell@ebdfc4655a67997a255a63b9e4b71abf32c98e6b # v1.31.1
         with:
           reporter: github-pr-review
           fail_on_error: true
@@ -39,7 +39,7 @@ jobs:
           fail_on_error: true
 
       - name: Markdown lint
-        uses: reviewdog/action-markdownlint@981f57d74426531fdeeac8d7dd88b5192e9e01da # v0.34.0
+        uses: reviewdog/action-markdownlint@16a84e29a125f2c98b1ce4bd8436ff8ffdd9da1c # v0.34.1
         with:
           reporter: github-pr-review
           fail_on_error: true
