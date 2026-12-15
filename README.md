@@ -48,8 +48,8 @@ labels, the regex manager for `# renovate:` comments in
 ## Shared preset for the homelab repos
 
 `homelab.json` holds the rules that infrastructure, smart-home, private-cloud,
-local-ai and homelab-engineering share. Their `renovate.json` extends it and adds only
-its own rules:
+local-ai and homelab-engineering share. Their `renovate.json` extends it and
+adds only its own rules:
 
 ```json
 {
