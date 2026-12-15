@@ -1,6 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "description": "Shared Renovate config of the homelab repos (infrastructure, smart-home, private-cloud, homelab-engineering). Extend it with github>TheRealArthurDent/renovate:homelab; repo-specific rules stay in the repo's renovate.json.",
+  "description": "Shared Renovate config of the homelab repos (infrastructure, smart-home, private-cloud, local-ai, homelab-engineering). Extend it with github>TheRealArthurDent/renovate:homelab; repo-specific rules stay in the repo's renovate.json.",
   "extends": [
     "config:recommended",
     ":enablePreCommit",

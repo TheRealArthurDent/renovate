@@ -34,7 +34,7 @@ The runs:
 
 - `renovate.yaml` with `config.json`: renovate, iracing-settings
 - `renovate-smarthome.yaml` with `config-smarthome.json`: homelab-engineering,
-  infrastructure, smart-home, private-cloud, node-red-flows,
+  infrastructure, smart-home, private-cloud, local-ai,
   ikea-firmware-downloader
 - `renovate-arduino.yaml` with `config-arduino.json`: the ESP8266 libraries
   and leakage-sensor
@@ -47,8 +47,8 @@ labels, the regex manager for `# renovate:` comments in
 
 ## Shared preset for the homelab repos
 
-`homelab.json` holds the rules that infrastructure, smart-home, private-cloud
-and homelab-engineering share. Their `renovate.json` extends it and adds only
+`homelab.json` holds the rules that infrastructure, smart-home, private-cloud,
+local-ai and homelab-engineering share. Their `renovate.json` extends it and adds only
 its own rules:
 
 ```json
