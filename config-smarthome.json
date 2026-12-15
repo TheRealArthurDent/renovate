@@ -76,6 +76,7 @@
     "TheRealArthurDent/infrastructure",
     "TheRealArthurDent/smart-home",
     "TheRealArthurDent/private-cloud",
+    "TheRealArthurDent/local-ai",
     "TheRealArthurDent/ikea-firmware-downloader"
   ],
   "reviewers": [
